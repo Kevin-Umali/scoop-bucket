@@ -1,19 +1,19 @@
 {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kevin-Umali/repyy/releases/download/v0.9.0/repyy_0.9.0_windows_amd64.zip",
+            "url": "https://github.com/Kevin-Umali/repyy/releases/download/v0.10.0/repyy_0.10.0_windows_amd64.zip",
             "bin": [
                 "repyy.exe"
             ],
-            "hash": "29a4fab415a2095e2ce19408079331a12ef9abdec76843accd31a7b8b6a04f9b"
+            "hash": "894885d34d40f51012641212aac2e598c4810ad6d5c958c3523fcc6d24c6245d"
         },
         "arm64": {
-            "url": "https://github.com/Kevin-Umali/repyy/releases/download/v0.9.0/repyy_0.9.0_windows_arm64.zip",
+            "url": "https://github.com/Kevin-Umali/repyy/releases/download/v0.10.0/repyy_0.10.0_windows_arm64.zip",
             "bin": [
                 "repyy.exe"
             ],
-            "hash": "247ab85d98e42f74e4e672f36fb17efddf4a886378951559f36b4762ffa8b140"
+            "hash": "c3476ce8791d73f3b731674394beb611288d41ca6f2f22eeafd069dfe7ddb02d"
         }
     },
     "homepage": "https://github.com/Kevin-Umali/repyy",
